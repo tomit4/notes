@@ -1158,3 +1158,34 @@ net-analyzer/nmap ipv6 ncat ndiff nping ssl
 # required by @selected
 # required by @world (argument)
 >=dev-libs/json-c-0.18 abi_x86_32
+# required by net-misc/curl-8.19.0::gentoo[openssl,quic]
+# required by sys-apps/flatpak-1.16.6::gentoo
+# required by @selected
+# required by @world (argument)
+>=net-libs/ngtcp2-1.22.0 abi_x86_32
+# required by x11-drivers/nvidia-drivers-595.58.03::gentoo[wayland]
+# required by sys-apps/hwloc-2.11.2-r1::gentoo[video_cards_nvidia]
+# required by @selected
+# required by @world (argument)
+>=gui-libs/egl-wayland2-1.0.1 abi_x86_32
+# required by media-video/ffmpeg-8.1::gentoo[vulkan]
+# required by dev-qt/qtmultimedia-6.10.3::gentoo[ffmpeg]
+# required by net-analyzer/wireshark-4.6.4::gentoo[gui]
+# required by @selected
+# required by @world (argument)
+>=media-libs/shaderc-2026.1 abi_x86_32
+# required by net-libs/gnutls-3.8.12-r1::gentoo[post-quantum]
+# required by app-emulation/qemu-10.2.2::gentoo[gnutls]
+# required by @selected
+# required by @world (argument)
+>=dev-libs/leancrypto-1.7.2-r3 abi_x86_32
+app-containers/docker-credential-helpers pass
+# required by net-misc/rustdesk-1.4.9::bentoo[wayland]
+# required by net-misc/rustdesk (argument)
+>=media-video/pipewire-1.6.7 gstreamer
+# required by app-containers/netavark-2.1.0::gentoo
+# required by app-containers/container-libs-0.70.0::gentoo[extra]
+# required by app-containers/podman-6.1.4::gentoo
+# required by @selected
+# required by @world (argument)
+>=net-firewall/nftables-1.1.7 json

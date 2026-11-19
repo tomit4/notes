@@ -9,6 +9,9 @@ set -o noclobber
 # create custom env variables:
 export XDG_CONFIG_HOME="$HOME/.config"
 
+# prevents DSR response warning in neovim
+export NVIM_NOTTYFAST="1 nvim"
+
 # set up python-virtualenvwrapper
 # https://wiki.archlinux.org/title/Python/Virtual_environment
 # export WORKON_HOME=~/.virtualenvs
