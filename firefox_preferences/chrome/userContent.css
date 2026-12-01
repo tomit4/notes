@@ -28,3 +28,11 @@
 /* #attachmentsView { */
 /* color: #ffffff !important; */
 /* } */
+
+/* Nova rounded corners remove */
+@-moz-document url-prefix("about:"), url-prefix("chrome:") {
+  /* Firefox pages like settings etc. */
+  :root {
+    --border-radius-medium: var(--border-radius-small, 4px) !important;
+  }
+}
