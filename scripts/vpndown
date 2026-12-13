@@ -7,15 +7,16 @@ main() {
         exit 1
     else
         set +o noclobber
-        rc-service wg-quick.ch-zrh-wg-003 stop #2>/dev/null
+        # rc-service wg-quick.es-bcn-wg-001 stop #2>/dev/null
+        # rc-service wg-quick.nl-ams-wg-004 stop #2>/dev/null
+        wg-quick down nl-ams-wg-004 #2>/dev/null
         cat <<EOF >/etc/resolv.conf
-nameserver ::1
-nameserver 127.0.0.1
-options trust-ad
+nameserver 9.9.9.9
+nameserver 149.112.112.112
 EOF
         chattr +i /etc/resolv.conf
-        docker container start pihole-unbound #2>/dev/null
-        rc-service dhcpcd restart             #2>/dev/null
+        resolvconf -u
+        rc-service dhcpcd restart #2>/dev/null
         set -o noclobber
         docker container restart searxng #2>/dev/null
     fi

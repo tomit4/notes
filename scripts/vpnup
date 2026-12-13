@@ -6,11 +6,13 @@ main() {
         echo "This script must be run as root!"
         exit 1
     else
-        docker container stop pihole-unbound #2>/dev/null
         chattr -i /etc/resolv.conf
-        rc-service dhcpcd restart               #2>/dev/null
-        rc-service wg-quick.ch-zrh-wg-003 start #2>/dev/null
-        docker container restart searxng        #2>/dev/null
+        rc-service dhcpcd restart #2>/dev/null
+        # rc-service wg-quick.es-bcn-wg-001 start #2>/dev/null
+        # rc-service wg-quick.nl-ams-wg-004 start #2>/dev/null
+        wg-quick up nl-ams-wg-004 #2>/dev/null
+        resolvconf -u
+        docker container restart searxng #2>/dev/null
     fi
 }
 
