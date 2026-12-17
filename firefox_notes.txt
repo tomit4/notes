@@ -211,3 +211,4 @@ sidebar.revamp to false
 Disable Nova:
 browser.nova.enabled
 (disable all other nova related configs)
+Firefox locks browser.nova.enabled by default, to unlock it, see firefox_preferences folder and follow autoconfig instructions.
